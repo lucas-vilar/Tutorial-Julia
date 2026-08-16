@@ -1,6 +1,16 @@
 
 # Preparo dos sistemas da Jujuzinha 
 
+## Etapa 0 - Separação das cadeias
+
+Antes de tudo, deve-se separar cada proteína nas cadeias A-C e B-D.
+
+Para isso rodar o comando:
+
+```bash
+python split_ns2b_ns3.py 6MO2.pdb 6MO2_sep.pdb
+```
+
 ## 👁️ Etapa 1 - Separação das proteínas e verificação dos resíduos
 A primeira etapa é separar as proteínas em um único arquivo para cada. Entao, no pymol, selecionar "chains" e clicar nas cadeias que voce quer excluir. Em seguida, clicar em (sele) > "A" > "remove atoms". Restara somente a proteina com as cadeias de interesse. Salvar como denv_B_D. 
 
